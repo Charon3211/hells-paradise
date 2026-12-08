@@ -1,0 +1,97 @@
+/* ============================================================
+   HELL'S PARADISE // V-TAPER TERMINAL — design tokens
+   Dark only. Black-metal gym terminal meets luxury sports tech.
+   All gated text pairs verified AA by scripts/check-contrast.mjs.
+   ============================================================ */
+
+:root {
+  /* surfaces */
+  --bg-0: #000000;
+  --bg-1: #07070a;
+  --bg-2: #0d0d12;
+  --surface: rgba(255, 255, 255, 0.03);
+  --surface-2: rgba(255, 255, 255, 0.05);
+
+  /* maroon depth + hot pink accent */
+  --maroon-900: #3d0714;
+  --maroon-700: #5c0a1e;
+  --maroon-500: #8a1230;
+  --pink-500: #ff2d78;
+  --pink-300: #ff5ca0;
+  --pink-glow: rgba(255, 45, 120, 0.35);
+  --pink-glow-soft: rgba(255, 45, 120, 0.16);
+
+  /* text */
+  --text-hi: #f4f1f2;
+  --text-mid: #a89aa0;
+  --text-low: #5e5258; /* decorative / disabled only — not AA for body copy */
+
+  /* hairlines */
+  --hairline: rgba(255, 45, 120, 0.18);
+  --hairline-soft: rgba(255, 255, 255, 0.07);
+
+  /* glass */
+  --glass-bg: rgba(10, 8, 12, 0.72);
+  --glass-blur: 18px;
+
+  /* radii */
+  --r-20: 20px;
+  --r-28: 28px;
+  --r-36: 36px;
+
+  /* 4px scale, 8-pt rhythm */
+  --sp-1: 4px;
+  --sp-2: 8px;
+  --sp-3: 12px;
+  --sp-4: 16px;
+  --sp-5: 20px;
+  --sp-6: 24px;
+  --sp-8: 32px;
+  --sp-10: 40px;
+  --sp-12: 48px;
+
+  /* type scale */
+  --font-display: 'Big Shoulders Display', 'Arial Narrow', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  --fs-display: clamp(2.4rem, 9vw, 3.4rem);
+  --fs-title: clamp(1.5rem, 5.6vw, 1.9rem);
+  --fs-body: 0.9375rem;
+  --fs-body-lg: 1.0625rem;
+  --fs-label: 0.6875rem;
+  --fs-micro: 0.625rem;
+  --fs-num: clamp(1.3rem, 5vw, 1.7rem);
+
+  /* motion (framer springs live in JS; these are the few CSS fallbacks) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  /* safe areas */
+  --safe-top: env(safe-area-inset-top, 0px);
+  --safe-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-left: env(safe-area-inset-left, 0px);
+  --safe-right: env(safe-area-inset-right, 0px);
+
+  /* shell metrics */
+  --tabbar-h: 64px;
+  --thumb-gap: 10px;
+
+  /* keyboard offset (px), set by useKeyboardSafe; 0 when closed */
+  --kb-inset: 0px;
+
+  /* heatmap intensity ramp */
+  --hm-0: rgba(255, 255, 255, 0.05);
+  --hm-1: #5c0a1e;
+  --hm-2: #8a1230;
+  --hm-3: #c4154a;
+  --hm-4: #ff2d78;
+
+  color-scheme: dark;
+}
+
+/* Per-day accent tints — base: fills/large display, hi: text-safe. */
+[data-split='PSH'] { --day: #ff2d78; --day-hi: #ff5ca0; }
+[data-split='PUL'] { --day: #d6247f; --day-hi: #f45fa8; }
+[data-split='LEG'] { --day: #c4154a; --day-hi: #ff4d6d; }
+[data-split='UPR'] { --day: #e4498b; --day-hi: #ff7ab0; }
+[data-split='LWR'] { --day: #b52258; --day-hi: #e0609e; }
+[data-split='CC']  { --day: #ff5c72; --day-hi: #ff8fa9; }
+[data-split='RST'] { --day: #a04258; --day-hi: #c98ba4; }

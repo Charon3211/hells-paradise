@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>HELL'S PARADISE // V-TAPER TERMINAL</title>
+    <meta name="description" content="V-TAPER TERMINAL — offline-first gym tracking. Log splits, chase PRs, rest like a villain." />
+    <meta name="theme-color" content="#000000" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="HELL'S" />
+    <meta name="application-name" content="HELL'S" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" type="image/svg+xml" href="%BASE_URL%icons/favicon.svg" />
+    <link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%icons/apple-touch-icon.png" />
+    <!-- iPhone 14 Pro Max / 15 Pro Max splash (430x932 pt @3x) -->
+    <link
+      rel="apple-touch-startup-image"
+      href="%BASE_URL%icons/splash-1290x2796.png"
+      media="(device-width: 430px) and (device-height: 932px) and (-webkit-device-pixel-ratio: 3) and (orientation: portrait)"
+    />
+    <!-- iPhone SE / 8 (375x667 pt @2x) splash -->
+    <link
+      rel="apple-touch-startup-image"
+      href="%BASE_URL%icons/splash-750x1334.png"
+      media="(device-width: 375px) and (device-height: 667px) and (-webkit-device-pixel-ratio: 2) and (orientation: portrait)"
+    />
+    <style>
+      /* First-paint shell: pitch black before JS boots, no white flash. */
+      html,
+      body {
+        margin: 0;
+        background: #000;
+      }
+      #root {
+        min-height: 100dvh;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

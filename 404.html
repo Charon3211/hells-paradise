@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>HELL'S PARADISE // V-TAPER TERMINAL</title>
+    <style>
+      html,
+      body {
+        margin: 0;
+        background: #000;
+        color: #f4f1f2;
+        font-family: 'JetBrains Mono', monospace;
+      }
+      .msg {
+        position: fixed;
+        inset: 0;
+        display: grid;
+        place-items: center;
+        letter-spacing: 0.2em;
+        font-size: 12px;
+        text-transform: uppercase;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="msg">REROUTING // HELL'S PARADISE…</div>
+    <script>
+      // HashRouter app: every route lives in index.html. If a path-only deep
+      // link ever lands here (e.g. someone shares /progress without the hash),
+      // send it back to the app root and re-attach the hash.
+      (function () {
+        var base = '/REPLACE_WITH_REPO_NAME/';
+        if (location.pathname.indexOf(base) === 0) {
+          location.replace(base + (location.hash || '#/'));
+        } else {
+          // Served from a nested path we don't know: fall back to same dir.
+          var dir = location.pathname.replace(/[^/]*$/, '');
+          location.replace(dir + (location.hash || '#/'));
+        }
+      })();
+    </script>
+  </body>
+</html>
